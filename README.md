@@ -147,22 +147,6 @@ This project is licensed under the **MIT License** — you are free to use, modi
 
 ---
 
-## ✨ Author
-
-**Chaitra T.M**
-Beginner Data Science & AI Enthusiast
-Exploring ML, Data Analysis, and Visualization
-
-🌐 *GitHub:* [your-username](https://github.com/ChaitraTM)
-
----
-
-> 💡 *“Because every movie deserves its perfect audience.”*
-
-```
-
----
-
-Would you like me to add **badges** (Python 🐍 | Scikit-learn 🤖 | MIT License | Tableau 📊) at the top of your README for a professional GitHub look?  
+look?  
 They make your repo stand out visually and look great for your portfolio.
 ```
