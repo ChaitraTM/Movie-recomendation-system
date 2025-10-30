@@ -1,7 +1,7 @@
 
 # 🎬 Movie Recommendation System  
 
-![Dashboard Visualization](dashboard_visualization.png)  
+![Dashboard Visualization](tableau_dashboard.png)  
 *(Sample Tableau dashboard showing movie trends, genres, and ratings.)*  
 
 ---
