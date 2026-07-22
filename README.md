@@ -40,7 +40,7 @@ This project demonstrates the integration of data preprocessing, machine learnin
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/Movie-Recommendation-System.git
+git clone https://github.com/ChaitraTM/Movie-Recommendation-System.git
 cd Movie-Recommendation-System
 ````
 
